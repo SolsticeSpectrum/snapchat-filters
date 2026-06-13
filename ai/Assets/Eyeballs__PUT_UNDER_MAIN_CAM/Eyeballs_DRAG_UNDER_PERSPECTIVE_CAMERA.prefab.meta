@@ -1,0 +1,327 @@
+- !<AssetImportMetadata/bd3be703-0f7f-4193-84d0-df4aacf8726e>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 7aceccad-09c9-4903-8c11-3dadea858c63
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 7aceccad-09c9-4903-8c11-3dadea858c63
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    ObjectPrefab: !<own> cea40b19-2440-4a95-bbac-d66e17ce85ad
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings/efbeb95a-02cb-4929-a952-0510522fab71>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<Head/033c1291-3864-41ce-b99b-6e36d2c18241>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  AttachmentPointType: HeadCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+- !<Head/067f433a-bf59-4dcb-b728-56baa819a068>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  AttachmentPointType: RightEyeballCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+- !<Head/1703c7e0-01c0-4030-920d-14a49551a5a1>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  AttachmentPointType: LeftEyeballCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+- !<SceneObject/28bd3b3f-b9ee-402a-af8b-879b5705a039>
+  PrefabRemaps:
+    []
+  Name: Eyeball Left
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5eb303b3-fc90-49ad-8dac-612995da7126
+    - !<own> c9617a4c-afe6-432d-a0bc-15b2fc34d1fa
+  Components:
+    - !<own> 1703c7e0-01c0-4030-920d-14a49551a5a1
+- !<SceneObject/2dd225e7-4188-4e72-a5bd-9a681a414e10>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: -0.063781, y: -7.881472, z: -48.035378}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7a63afe3-5844-4124-9fcc-ca210afd392d
+  Components:
+    - !<own> 033c1291-3864-41ce-b99b-6e36d2c18241
+- !<ObjectPrefab/4108cd11-316e-4380-99ad-35232d7db70b>
+  PackagePath: Eyeballs_DRAG_UNDER_PERSPECTIVE_CAMERA
+  objects:
+    - !<own> e991a033-dffe-4bb3-804f-4d59251ebb17
+  LazyLoading: false
+  RetainAssets: true
+- !<RenderMeshVisual/51237210-c967-425d-8fc8-d6f6f7cc16da>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> da240864-7c16-46aa-bb64-0bd22d7f281e
+  Mesh: !<reference> bb30d2bb-fc1f-4de4-b339-8d134b3cc697
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/5454ebb3-d331-430b-ab98-b7ae0994ff10>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b294bcda-cbd4-4bfc-87ad-b4ddf202dd74
+  Mesh: !<reference> 29fb4e26-a347-4f7d-8232-f1d6b9141a20
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5eb303b3-fc90-49ad-8dac-612995da7126>
+  PrefabRemaps:
+    []
+  Name: Choroid
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cb1de750-94a6-4096-8048-9814514d33f9
+- !<SceneObject/7a63afe3-5844-4124-9fcc-ca210afd392d>
+  PrefabRemaps:
+    []
+  Name: Face Mesh Occluder
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 95c829a4-efcd-475d-86cf-a8d75f2bfb9e
+- !<SceneObject/815a3c1b-0e9d-4436-8f4e-2921b34ff529>
+  PrefabRemaps:
+    []
+  Name: Choroid
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 51237210-c967-425d-8fc8-d6f6f7cc16da
+- !<RenderMeshVisual/95c829a4-efcd-475d-86cf-a8d75f2bfb9e>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 275ec25b-f50e-4e8a-bfca-db55654b5fff
+  Mesh: !<reference> 3e9c5e41-e827-478d-88d4-41f4b36242ea
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/be28b0bc-54db-4385-b8bd-65b8cd73138e>
+  PrefabRemaps:
+    []
+  Name: Sclera
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bff89071-bb19-4ee6-8372-2aec5322b6d9
+- !<RenderMeshVisual/bff89071-bb19-4ee6-8372-2aec5322b6d9>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b294bcda-cbd4-4bfc-87ad-b4ddf202dd74
+  Mesh: !<reference> 29fb4e26-a347-4f7d-8232-f1d6b9141a20
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c9617a4c-afe6-432d-a0bc-15b2fc34d1fa>
+  PrefabRemaps:
+    []
+  Name: Sclera
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5454ebb3-d331-430b-ab98-b7ae0994ff10
+- !<RenderMeshVisual/cb1de750-94a6-4096-8048-9814514d33f9>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> da240864-7c16-46aa-bb64-0bd22d7f281e
+  Mesh: !<reference> bb30d2bb-fc1f-4de4-b339-8d134b3cc697
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/cea40b19-2440-4a95-bbac-d66e17ce85ad>
+  SourceRemaps:
+    - 12292549-bb51-458c-92f7-cefa30903dbb: 067f433a-bf59-4dcb-b728-56baa819a068
+    - 12e2cb21-9b3c-4a43-9aec-53fe73a06431: 1703c7e0-01c0-4030-920d-14a49551a5a1
+    - 1cd9d25c-6cea-4e31-9391-dadf2c6b5854: be28b0bc-54db-4385-b8bd-65b8cd73138e
+    - 24529486-6703-493c-9ba8-ab882cdbbc05: d243a3c4-dc54-47bd-bde3-421efcd9b596
+    - 2afeff09-d92a-49e4-bca0-96ac05f6d6ae: bff89071-bb19-4ee6-8372-2aec5322b6d9
+    - 2fabed5e-224d-4d8b-8c69-d684621ae354: 815a3c1b-0e9d-4436-8f4e-2921b34ff529
+    - 35cbf09c-5a40-4444-99b8-54cf4b871fc3: 5eb303b3-fc90-49ad-8dac-612995da7126
+    - 362db0af-1d07-42ae-a17d-73735e2d729a: 28bd3b3f-b9ee-402a-af8b-879b5705a039
+    - 5141674a-43e9-40a6-a93d-36db688dc6bd: 7a63afe3-5844-4124-9fcc-ca210afd392d
+    - 61c1a8c2-fcdc-47d8-a7bd-69d0980950be: cb1de750-94a6-4096-8048-9814514d33f9
+    - 763e341f-506e-48c4-83e3-20f9639c4b23: 033c1291-3864-41ce-b99b-6e36d2c18241
+    - aa82d361-6780-429e-99fc-c47ac695ce3f: c9617a4c-afe6-432d-a0bc-15b2fc34d1fa
+    - bf4921f6-3880-4f86-aa61-84b77174d84a: 5454ebb3-d331-430b-ab98-b7ae0994ff10
+    - c35df80e-645b-4128-a41f-e9bd76ccf255: 2dd225e7-4188-4e72-a5bd-9a681a414e10
+    - e82dedf1-189f-40fd-a57a-3a878a302207: 51237210-c967-425d-8fc8-d6f6f7cc16da
+    - e9652a88-af2a-47ca-ab0f-bc6be4f79630: 95c829a4-efcd-475d-86cf-a8d75f2bfb9e
+    - fc9481fc-dbfc-482b-bcb2-4bc5ecd8725b: e991a033-dffe-4bb3-804f-4d59251ebb17
+  SourceState: !<own> 4108cd11-316e-4380-99ad-35232d7db70b
+- !<SceneObject/d243a3c4-dc54-47bd-bde3-421efcd9b596>
+  PrefabRemaps:
+    []
+  Name: Eyeball Right
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 815a3c1b-0e9d-4436-8f4e-2921b34ff529
+    - !<own> be28b0bc-54db-4385-b8bd-65b8cd73138e
+  Components:
+    - !<own> 067f433a-bf59-4dcb-b728-56baa819a068
+- !<SceneObject/e991a033-dffe-4bb3-804f-4d59251ebb17>
+  PrefabRemaps:
+    []
+  Name: Eyeballs_PLACE_UNDER_PERSPECTIVE_CAMERA
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 28bd3b3f-b9ee-402a-af8b-879b5705a039
+    - !<own> d243a3c4-dc54-47bd-bde3-421efcd9b596
+    - !<own> 2dd225e7-4188-4e72-a5bd-9a681a414e10
+  Components:
+    []

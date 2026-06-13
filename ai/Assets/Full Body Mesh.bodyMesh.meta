@@ -1,0 +1,14 @@
+- !<AssetImportMetadata/d2179969-1407-4e60-9c47-842e2d8d093d>
+  ImportedAssetIds:
+    BodyMesh: !<reference> fa9a7951-f63e-48f5-b20e-cf53d1f55f4b
+  ImporterName: BodyMeshImporter
+  PrimaryAsset: !<reference> fa9a7951-f63e-48f5-b20e-cf53d1f55f4b
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings/b40eda57-9eb2-4179-a8f7-ddf7bd5665b3>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

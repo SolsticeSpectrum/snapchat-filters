@@ -1,0 +1,92 @@
+- !<Material/b294bcda-cbd4-4bfc-87ad-b4ddf202dd74>
+  PackagePath: ""
+  PassesInfo:
+    - !<own> 55a2dbde-9bad-48ec-8948-09b2473bd4de
+- !<PassInfo/55a2dbde-9bad-48ec-8948-09b2473bd4de>
+  DepthWrite: true
+  DepthTest: true
+  DepthFunction: LessEqual
+  TwoSided: false
+  ColorMask: {x: true, y: true, z: true, w: true}
+  CullMode: Back
+  PolygonOffset: {x: 0.100000, y: 0.000000}
+  FrustumCulling: Auto
+  FrustumCullPad: 0.000000
+  InstanceCount: 1
+  Defines:
+    []
+  BlendMode: PremultipliedAlphaAuto
+  Properties:
+    Port_Albedo_N006:
+      typeIdx: 4
+      value: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Port_Default_N083:
+      typeIdx: 4
+      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+    Port_Default_N085:
+      typeIdx: 1
+      value: 0.000000
+    Port_Default_N097:
+      typeIdx: 4
+      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+    Port_Default_N098:
+      typeIdx: 4
+      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+    Port_Emissive_N006:
+      typeIdx: 4
+      value: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Port_Input0_N005:
+      typeIdx: 1
+      value: 1.000000
+    Port_Input0_N025:
+      typeIdx: 1
+      value: 1.000000
+    Port_Input2_N012:
+      typeIdx: 1
+      value: 0.100000
+    Port_Value3_N100:
+      typeIdx: 1
+      value: 1.000000
+    PreviewEnabled:
+      typeIdx: 0
+      value: 0
+    background:
+      typeIdx: 9
+      value:
+        id: 3dcbd319-c4f0-461a-84c4-4f839352b24e
+        sampler:
+          filteringMode: Trilinear
+          wrapModeU: MirroredRepeat
+          wrapModeV: MirroredRepeat
+          wrapModeW: MirroredRepeat
+          borderColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}
+          mipmaps: false
+        type: Texture2D
+    baseColor:
+      typeIdx: 4
+      value: {x: 1.000000, y: 1.000000, z: 1.000000}
+    chromaticAberration:
+      typeIdx: 1
+      value: 0.025000
+    darken:
+      typeIdx: 1
+      value: 0.000000
+    exponent:
+      typeIdx: 1
+      value: 3.380000
+    indexOfRefraction:
+      typeIdx: 1
+      value: 1.400000
+    intensity:
+      typeIdx: 1
+      value: 0.010000
+    metallic:
+      typeIdx: 1
+      value: 0.000000
+    roughness:
+      typeIdx: 1
+      value: 0.000000
+    thickness:
+      typeIdx: 1
+      value: 0.000000
+  Pass: !<reference> 6f97d2c6-b514-452a-b66d-bb48319c2617

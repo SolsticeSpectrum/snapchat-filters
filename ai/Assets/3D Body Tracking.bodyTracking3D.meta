@@ -1,0 +1,14 @@
+- !<AssetImportMetadata/853b9922-ce68-40d3-832e-1f94ea798e8a>
+  ImportedAssetIds:
+    BodyTracking3DAsset: !<reference> 76d15244-79ca-49c1-ac3c-e2494810a113
+  ImporterName: BodyTracking3DAssetImporter
+  PrimaryAsset: !<reference> 76d15244-79ca-49c1-ac3c-e2494810a113
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings/52335bd0-ed30-400a-bc55-960073cc252c>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

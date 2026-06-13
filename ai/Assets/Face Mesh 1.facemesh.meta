@@ -1,0 +1,14 @@
+- !<AssetImportMetadata/18c5f8c6-2cdf-4f0b-8d84-e24f850ffa0c>
+  ImportedAssetIds:
+    FaceMesh: !<reference> 8e137609-922e-4fe5-8964-238da9abd103
+  ImporterName: FaceMeshImporter
+  PrimaryAsset: !<reference> 8e137609-922e-4fe5-8964-238da9abd103
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings/f0e1dd10-d452-4014-b3cf-6d225d4ac718>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

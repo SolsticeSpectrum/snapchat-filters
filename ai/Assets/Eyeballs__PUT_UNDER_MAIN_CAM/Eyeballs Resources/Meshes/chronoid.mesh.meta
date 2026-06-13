@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/9a5b8cda-f0e7-4502-ba76-8cdff2a07c6d>
+  ImportedAssetIds:
+    FileMesh: !<reference> bb30d2bb-fc1f-4de4-b339-8d134b3cc697
+  ImporterName: FileMeshImporter
+  PrimaryAsset: !<reference> bb30d2bb-fc1f-4de4-b339-8d134b3cc697
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings/2d0846bd-bb4e-48c3-b927-80c5fc892f74>
+    {}
+  CompressionSettings: !<SingleCompressionSettings/02904d69-0f0b-43d8-969b-067a8ca166d3>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

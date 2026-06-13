@@ -1,0 +1,13 @@
+- !<RenderTarget/fb541f2a-d3f6-485d-9c8d-65f8c7e5b48d>
+  PackagePath: ""
+  UseScreenResolution: true
+  Resolution:
+    x: 900
+    y: 1600
+  AntialiasingMode: Disabled
+  AntialiasingQuality: Ultra
+  MSAAStrategy: OnlyWhenRequired
+  ClearColorOption: None
+  ClearColor: {x: 0.000000, y: 0.000000, z: 0.000000, w: 0.000000}
+  InputTexture: !<reference> 91e71e91-d684-40cd-9739-c1e41fe55687
+  DepthBuffer: Auto

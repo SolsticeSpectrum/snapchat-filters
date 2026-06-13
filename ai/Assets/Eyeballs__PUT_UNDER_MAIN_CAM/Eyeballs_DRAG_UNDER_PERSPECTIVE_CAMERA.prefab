@@ -1,0 +1,293 @@
+- !<ObjectPrefab/7aceccad-09c9-4903-8c11-3dadea858c63>
+  PackagePath: ""
+  objects:
+    - !<own> fc9481fc-dbfc-482b-bcb2-4bc5ecd8725b
+  LazyLoading: false
+  RetainAssets: true
+- !<Head/12292549-bb51-458c-92f7-cefa30903dbb>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  AttachmentPointType: RightEyeballCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+- !<Head/12e2cb21-9b3c-4a43-9aec-53fe73a06431>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  AttachmentPointType: LeftEyeballCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+- !<SceneObject/1cd9d25c-6cea-4e31-9391-dadf2c6b5854>
+  PrefabRemaps:
+    []
+  Name: Sclera
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2afeff09-d92a-49e4-bca0-96ac05f6d6ae
+- !<SceneObject/24529486-6703-493c-9ba8-ab882cdbbc05>
+  PrefabRemaps:
+    []
+  Name: Eyeball Right
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2fabed5e-224d-4d8b-8c69-d684621ae354
+    - !<own> 1cd9d25c-6cea-4e31-9391-dadf2c6b5854
+  Components:
+    - !<own> 12292549-bb51-458c-92f7-cefa30903dbb
+- !<RenderMeshVisual/2afeff09-d92a-49e4-bca0-96ac05f6d6ae>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b294bcda-cbd4-4bfc-87ad-b4ddf202dd74
+  Mesh: !<reference> 29fb4e26-a347-4f7d-8232-f1d6b9141a20
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2fabed5e-224d-4d8b-8c69-d684621ae354>
+  PrefabRemaps:
+    []
+  Name: Choroid
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e82dedf1-189f-40fd-a57a-3a878a302207
+- !<SceneObject/35cbf09c-5a40-4444-99b8-54cf4b871fc3>
+  PrefabRemaps:
+    []
+  Name: Choroid
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 61c1a8c2-fcdc-47d8-a7bd-69d0980950be
+- !<SceneObject/362db0af-1d07-42ae-a17d-73735e2d729a>
+  PrefabRemaps:
+    []
+  Name: Eyeball Left
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 35cbf09c-5a40-4444-99b8-54cf4b871fc3
+    - !<own> aa82d361-6780-429e-99fc-c47ac695ce3f
+  Components:
+    - !<own> 12e2cb21-9b3c-4a43-9aec-53fe73a06431
+- !<SceneObject/5141674a-43e9-40a6-a93d-36db688dc6bd>
+  PrefabRemaps:
+    []
+  Name: Face Mesh Occluder
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e9652a88-af2a-47ca-ab0f-bc6be4f79630
+- !<RenderMeshVisual/61c1a8c2-fcdc-47d8-a7bd-69d0980950be>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> da240864-7c16-46aa-bb64-0bd22d7f281e
+  Mesh: !<reference> bb30d2bb-fc1f-4de4-b339-8d134b3cc697
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<Head/763e341f-506e-48c4-83e3-20f9639c4b23>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  AttachmentPointType: HeadCenter
+  FaceIndex: 0
+  AttachedBarycentricVertex:
+    indices:
+      - 0
+      - 0
+      - 0
+    weights:
+      - 0.000000
+      - 0.000000
+      - 0.000000
+- !<SceneObject/aa82d361-6780-429e-99fc-c47ac695ce3f>
+  PrefabRemaps:
+    []
+  Name: Sclera
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bf4921f6-3880-4f86-aa61-84b77174d84a
+- !<RenderMeshVisual/bf4921f6-3880-4f86-aa61-84b77174d84a>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b294bcda-cbd4-4bfc-87ad-b4ddf202dd74
+  Mesh: !<reference> 29fb4e26-a347-4f7d-8232-f1d6b9141a20
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c35df80e-645b-4128-a41f-e9bd76ccf255>
+  PrefabRemaps:
+    []
+  Name: Head Binding
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: -0.063781, y: -7.881472, z: -48.035378}
+    rotation: {x: 0.000000, y: -0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5141674a-43e9-40a6-a93d-36db688dc6bd
+  Components:
+    - !<own> 763e341f-506e-48c4-83e3-20f9639c4b23
+- !<RenderMeshVisual/e82dedf1-189f-40fd-a57a-3a878a302207>
+  PrefabRemaps:
+    []
+  Name: component_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> da240864-7c16-46aa-bb64-0bd22d7f281e
+  Mesh: !<reference> bb30d2bb-fc1f-4de4-b339-8d134b3cc697
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/e9652a88-af2a-47ca-ab0f-bc6be4f79630>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 275ec25b-f50e-4e8a-bfca-db55654b5fff
+  Mesh: !<reference> 3e9c5e41-e827-478d-88d4-41f4b36242ea
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/fc9481fc-dbfc-482b-bcb2-4bc5ecd8725b>
+  PrefabRemaps:
+    []
+  Name: Eyeballs_PLACE_UNDER_PERSPECTIVE_CAMERA
+  Enabled: true
+  Layers: 1
+  LocalTransform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  Children:
+    - !<own> 362db0af-1d07-42ae-a17d-73735e2d729a
+    - !<own> 24529486-6703-493c-9ba8-ab882cdbbc05
+    - !<own> c35df80e-645b-4128-a41f-e9bd76ccf255
+  Components:
+    []
